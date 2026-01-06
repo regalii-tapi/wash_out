@@ -77,7 +77,7 @@ module WashOut
         :strip_namespaces => true,
         :advanced_typecasting => true,
         :convert_tags_to => (
-          snakecase ? lambda { |tag| tag.snakecase.to_sym }
+          snakecase ? lambda { |tag| tag.underscore.to_sym }
                     : lambda { |tag| tag.to_sym }
         )
       )
